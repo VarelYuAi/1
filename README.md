@@ -1,4 +1,4 @@
 # 1
 1
-jamal123\n
+jamal123
 im learnin to code
